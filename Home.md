@@ -71,4 +71,6 @@ Welcome to the trading wiki!
         }
     }
 ```
-    
+  
+* Start celery worker  
+> celery --app=backtest.tasks:app worker --loglevel=INFO
