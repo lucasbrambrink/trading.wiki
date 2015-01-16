@@ -1,4 +1,4 @@
-```
+``` javascript
 Welcome to the trading wiki!
     json = {
         'backtest': {
